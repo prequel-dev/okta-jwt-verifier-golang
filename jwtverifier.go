@@ -26,12 +26,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/shubangmck/okta-jwt-verifier-golang/v2/adaptors"
-	"github.com/shubangmck/okta-jwt-verifier-golang/v2/adaptors/lestrratGoJwx"
-	"github.com/shubangmck/okta-jwt-verifier-golang/v2/discovery"
-	"github.com/shubangmck/okta-jwt-verifier-golang/v2/discovery/oidc"
-	"github.com/shubangmck/okta-jwt-verifier-golang/v2/errors"
-	"github.com/shubangmck/okta-jwt-verifier-golang/v2/utils"
+	"github.com/prequel-dev/okta-jwt-verifier-golang/v2/adaptors"
+	"github.com/prequel-dev/okta-jwt-verifier-golang/v2/adaptors/lestrratGoJwx"
+	"github.com/prequel-dev/okta-jwt-verifier-golang/v2/discovery"
+	"github.com/prequel-dev/okta-jwt-verifier-golang/v2/discovery/oidc"
+	"github.com/prequel-dev/okta-jwt-verifier-golang/v2/errors"
+	"github.com/prequel-dev/okta-jwt-verifier-golang/v2/utils"
 )
 
 var (

@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"time"
 
-	jwtverifier "github.com/shubangmck/okta-jwt-verifier-golang/v2"
-	"github.com/shubangmck/okta-jwt-verifier-golang/v2/utils"
+	jwtverifier "github.com/prequel-dev/okta-jwt-verifier-golang/v2"
+	"github.com/prequel-dev/okta-jwt-verifier-golang/v2/utils"
 )
 
 // ForeverCache caches values forever

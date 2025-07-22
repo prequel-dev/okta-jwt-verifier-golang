@@ -16,7 +16,7 @@
 
 package oidc
 
-import "github.com/shubangmck/okta-jwt-verifier-golang/v2/discovery"
+import "github.com/prequel-dev/okta-jwt-verifier-golang/v2/discovery"
 
 type Oidc struct {
 	wellKnownUrl string

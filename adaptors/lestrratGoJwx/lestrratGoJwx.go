@@ -25,8 +25,8 @@ import (
 
 	"github.com/lestrrat-go/jwx/v2/jwk"
 	"github.com/lestrrat-go/jwx/v2/jws"
-	"github.com/shubangmck/okta-jwt-verifier-golang/v2/adaptors"
-	"github.com/shubangmck/okta-jwt-verifier-golang/v2/utils"
+	"github.com/prequel-dev/okta-jwt-verifier-golang/v2/adaptors"
+	"github.com/prequel-dev/okta-jwt-verifier-golang/v2/utils"
 )
 
 func (lgj *LestrratGoJwx) fetchJwkSet(jwkUri string) (interface{}, error) {

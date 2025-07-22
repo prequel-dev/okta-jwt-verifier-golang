@@ -1,4 +1,4 @@
-module github.com/shubangmck/okta-jwt-verifier-golang/v2
+module github.com/prequel-dev/okta-jwt-verifier-golang/v2
 
 go 1.19
 

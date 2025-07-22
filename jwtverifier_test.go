@@ -31,9 +31,9 @@ import (
 	"time"
 
 	"github.com/jarcoal/httpmock"
-	"github.com/shubangmck/okta-jwt-verifier-golang/v2/adaptors/lestrratGoJwx"
-	"github.com/shubangmck/okta-jwt-verifier-golang/v2/discovery/oidc"
-	"github.com/shubangmck/okta-jwt-verifier-golang/v2/utils"
+	"github.com/prequel-dev/okta-jwt-verifier-golang/v2/adaptors/lestrratGoJwx"
+	"github.com/prequel-dev/okta-jwt-verifier-golang/v2/discovery/oidc"
+	"github.com/prequel-dev/okta-jwt-verifier-golang/v2/utils"
 	"github.com/stretchr/testify/require"
 )
 
