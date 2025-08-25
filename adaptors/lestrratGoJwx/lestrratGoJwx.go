@@ -66,7 +66,9 @@ func (lgj *LestrratGoJwx) Decode(jwt string, jwkUri string) (interface{}, error)
 		return nil, fmt.Errorf("could not cast %v to jwk.Set", value)
 	}
 
-	token, err := jws.Verify([]byte(jwt), jws.WithKeySet(jwkSet))
+	// SGC: add jws.WithInferAlgorithmFromKey(true) to handle cases where the algorithm is not specified.
+	// Microsoft has this issue:  curl "https://login.microsoftonline.com/0b8dfa89-3a75-49e5-b8a7-2946466f947f/discovery/v2.0/keys"
+	token, err := jws.Verify([]byte(jwt), jws.WithKeySet(jwkSet, jws.WithInferAlgorithmFromKey(true)))
 
 	if err != nil {
 		return nil, err
